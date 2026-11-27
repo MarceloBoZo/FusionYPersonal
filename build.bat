@@ -1,7 +1,8 @@
 @echo off
 setlocal
 set "ROOT=%~dp0"
-set "TOOLBOX=%LOCALAPPDATA%\Playnite\Toolbox.exe"
+set "TOOLBOX=C:\Playnite\Toolbox.exe"
+if not exist "%TOOLBOX%" set "TOOLBOX=%LOCALAPPDATA%\Playnite\Toolbox.exe"
 
 if not exist "%TOOLBOX%" goto no_toolbox
 if not exist "%ROOT%Source\theme.yaml" goto no_source
@@ -16,6 +17,7 @@ goto end
 
 :no_toolbox
 echo ERRO: Toolbox.exe nao encontrado em:
+echo "C:\Playnite\Toolbox.exe"
 echo "%TOOLBOX%"
 echo Verifique em qual pasta o Playnite esta instalado.
 goto end
