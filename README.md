@@ -1,10 +1,16 @@
 <!-- ![DownloadCount](https://img.shields.io/github/downloads/sakasakiking/FusionX/total.svg) -->
 
-# FusionZ
+# FusionY
+
+Fork of [FusionZ](https://github.com/Gameil7/FusionZ).
 
 Fork of [FusionX](https://github.com/sakasakiking/FusionX).
 
 A beautiful and consistent designed Theme for [Playnite](https://github.com/JosefNemec/Playnite) Desktop Mode.
+
+FusionY Changes
+
+- Support for the new Playnite Achievments, since the mod can't convert succefully from success story.
 
 ## Main Changes
 
@@ -73,3 +79,4 @@ It has supported:
 **Special Thanks**
 
 - sakasakiking for the original theme.
+- Gameil7 for the updated fork.
