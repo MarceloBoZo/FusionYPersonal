@@ -1,20 +1,11 @@
-AddonId: FusionZ_1e05f9eb-8760-41dc-ad68-58ca379961b0
+AddonId: FusionY_3280f2bb-a3d9-49ad-9147-273dd0e40461
 Packages:
-  - Version: 2.5.1
-    RequiredApiVersion: 2.9.0
-    ReleaseDate: 2026-08-26
-    PackageUrl: https://github.com/Gameil7/FusionZ/releases/download/v2.5.1/FusionZ_1e05f9eb-8760-41dc-ad68-58ca379961b0_2_5_1.pthm
-    Changelog:  
-    - Option to Hide Title if Logo is available in Theme modifier.
-    - Hide Header elements(logo, ratings, genres, links) when alternative video is playing in background. Only works in GridView for now.
-    - Can Play/Pause the video by clicking empty area in the Header.
-    - Can quick access EML settings/option by right clicking any empty area in Header.
-    - Genres will now wrap around to next line instead of overflowing.
-    - Feature Icons re-positioned.
-    - Play Button Color Change.
-  - Version: 2.6.1
+  - Version: 2.7.0
     RequiredApiVersion: 2.10.0
-    ReleaseDate: 2026-09-27
-    PackageUrl: https://github.com/Gameil7/FusionZ/releases/download/v2.6.1/FusionZ_1e05f9eb-8760-41dc-ad68-58ca379961b0_2_6_1.pthm
-    Changelog: 
-    - Can now click Completion Status change to it.
+    ReleaseDate: 2026-11-27
+    PackageUrl: https://github.com/MarceloBoZo/FusionYPersonal/releases/download/v2.7.0/FusionY_3280f2bb-a3d9-49ad-9147-273dd0e40461_2_7_0.pthm
+    Changelog:
+    - First FusionY release, based on FusionZ 2.6.1.
+    - Playnite Achievements support in the Details and Grid views, replacing SuccessStory.
+    - New theme ID and name, so it installs separately from FusionZ.
+    - build.bat now supports a portable Playnite in C:\Playnite and shows errors.

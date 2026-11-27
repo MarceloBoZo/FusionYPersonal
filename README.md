@@ -1,5 +1,3 @@
-<!-- ![DownloadCount](https://img.shields.io/github/downloads/sakasakiking/FusionX/total.svg) -->
-
 # FusionY
 
 Fork of [FusionZ](https://github.com/Gameil7/FusionZ).
@@ -10,9 +8,11 @@ A beautiful and consistent designed Theme for [Playnite](https://github.com/Jose
 
 FusionY Changes
 
-- Support for the new Playnite Achievments, since the mod can't convert succefully from success story.
+- Support for [Playnite Achievements](https://github.com/justin-delano/PlayniteAchievements) in both Details and Grid views, since the plugin's theme migration didn't work with this theme.
+- SuccessStory is no longer supported by this theme.
+- Separate theme name and ID, so it doesn't replace FusionZ.
 
-## Main Changes
+## Main Changes (inherited from FusionZ)
 
 - Play Button Color Change.
 
@@ -49,11 +49,11 @@ These changes only work in Gridview (for now).
 
 ## Support
 
-- If you found a bug or want to request a feature, please open a new issue in the [Issues Tracker](https://github.com/Gameil7/FusionZ/issues)
+- If you found a bug or want to request a feature, please open a new issue in the [Issues Tracker](https://github.com/MarceloBoZo/FusionYPersonal/issues)
 
 ## Installation
 
-- **A**: Download the latest packaged `pthm` theme file from the [Releases page](https://github.com/Gameil7/FusionZ/releases/latest) and open it.
+- **A**: Download the latest packaged `pthm` theme file from the [Releases page](https://github.com/MarceloBoZo/FusionYPersonal/releases/latest) and open it.
 
 ## Extensions Support
 
@@ -61,7 +61,7 @@ These changes only work in Gridview (for now).
 
 It has supported:
 
-- **Achievements:** [Playnite Achiements](https://github.com/Santodan/PlayniteAchievements)/[SuccessStory](https://playnite.link/addons.html#playnite-successstory-plugin) extension.
+- **Achievements:** [Playnite Achievements](https://github.com/justin-delano/PlayniteAchievements) extension. No theme migration needed.
 - **HowLongToBeat data:** [HowLongToBeat](https://playnite.link/addons.html#playnite-howlongtobeat-plugin) extension.
 - **Logos:** [Extra Metadata Loader](https://playnite.link/addons.html#ExtraMetadataLoader_705fdbca-e1fc-4004-b839-1d040b8b4429) extension.
 - **Customized Screenshots:** [ScreenshotsVisualizer](https://playnite.link/addons.html#playnite-screenshotsvisualizer-plugin) extension.
